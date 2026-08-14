@@ -1,0 +1,11 @@
+{
+    "id": "memoryMonitor",
+    "name": "Memory Monitor",
+    "description": "Displays current memory usage",
+    "version": "1.0.0",
+    "author": "TZ",
+    "type": "widget",
+    "capabilities": ["dankbar-widget"],
+    "component": "./MemoryMonitor.qml",
+    "icon": "save"
+}

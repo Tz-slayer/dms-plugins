@@ -1,0 +1,11 @@
+{
+    "id": "myPlugin",
+    "name": "System Monitor",
+    "description": "Unified CPU, memory, network, and GPU monitoring widget.",
+    "version": "1.0.0",
+    "author": "tz",
+    "type": "widget",
+    "capabilities": ["dankbar-widget"],
+    "component": "./MyPlugin.qml",
+    "icon": "memory"
+}

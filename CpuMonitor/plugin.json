@@ -1,0 +1,11 @@
+{
+    "id": "cpuMonitor",
+    "name": "CPU Monitor",
+    "description": "Displays real-time CPU usage in DankBar.",
+    "version": "1.0.0",
+    "author": "tz",
+    "type": "widget",
+    "capabilities": ["dankbar-widget"],
+    "component": "./CpuMonitor.qml",
+    "icon": "memory"
+}

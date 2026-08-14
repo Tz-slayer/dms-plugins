@@ -1,0 +1,11 @@
+{
+    "id": "networkMonitor",
+    "name": "Network Monitor",
+    "description": "Displays real-time network download and upload speeds in DankBar.",
+    "version": "1.0.0",
+    "author": "tz",
+    "type": "widget",
+    "capabilities": ["dankbar-widget"],
+    "component": "./NetworkMonitor.qml",
+    "icon": "network_check"
+}

@@ -1,0 +1,13 @@
+{
+    "id": "dankIsland",
+    "name": "Dank Island",
+    "description": "A dynamic island widget for DankBar",
+    "version": "0.1.0",
+    "author": "DankMaterialShell Contributors",
+    "type": "widget",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "icon": "view_stream",
+    "component": "./DankIsland.qml"
+}
